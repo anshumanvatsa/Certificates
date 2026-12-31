@@ -16,9 +16,6 @@
 - **Classification** — Logistic regression, decision trees, SVMs, ensemble methods
 - **Model Evaluation** — Cross-validation, performance metrics, bias-variance tradeoff
 
-### 🌟 Ideal Student Award
-- Recognizing **academic and extracurricular excellence**
-
 ---
 
 ## 📁 Files
@@ -26,7 +23,6 @@
 | File | Description |
 |------|-------------|
 | `anshuman.pdf` | Primary certification document |
-| `ideal_student.pdf` | Ideal Student Award certificate |
 | `r4x8s41o_1759000005174.pdf` | Additional certification |
 
 ---
